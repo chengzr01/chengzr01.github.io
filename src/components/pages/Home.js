@@ -42,10 +42,10 @@ function Page() {
             My research interests lie in <b>machine learning</b>,{" "}
             <b>natural language processing</b>, and{" "}
             <b>economics and computation</b>. I study language models as
-            strategic agents. My research develops theoretical foundations and
-            algorithmic methods for studying their agentic behavior, drawing on
-            insights and approaches from game theory. Through my research, I aim
-            to understand and address the alignment challenges and societal
+            strategic agents. My research develops theoretical characterizations
+            and algorithmic methods for studying their agentic behavior, drawing
+            on insights and approaches from game theory. Through my research, I
+            aim to understand and address the alignment challenges and societal
             impacts of artificial intelligence, particularly in law, economics,
             and politics.
           </p>
