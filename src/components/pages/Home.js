@@ -43,8 +43,9 @@ function Page() {
             <b>natural language processing</b>, and{" "}
             <b>economics and computation</b>. I study language models as
             strategic agents. My research develops theoretical characterizations
-            and algorithmic methods for studying their agentic behavior, drawing
-            on insights and approaches from game theory.
+            and algorithmic methods for understanding, improving, and aligning
+            their agentic behavior, drawing on insights and approaches from game
+            theory.
           </p>
           <div style={{ marginBottom: "1em", marginTop: "1em" }}></div>
           <h2 className="section-title">Recent Work</h2>
