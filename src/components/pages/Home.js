@@ -40,11 +40,12 @@ function Page() {
           </p>
           <p style={{ marginBottom: "0.5em", marginTop: "0.5em" }}>
             My research interests lie in <b>machine learning</b>,{" "}
-            <b>natural language processing</b>, and{" "}
-            <b>economics and computation</b>. I study language models as
-            strategic agents. My research develops theoretical and algorithmic
-            methods for understanding, improving, and aligning their agentic
-            behavior, drawing on insights and approaches from game theory.
+            <b>economics and computation</b>, and{" "}
+            <b>natural language processing</b>. I study language models as
+            strategic agents in science and society. My research develops
+            theoretical and algorithmic methods for <b>understanding</b>,{" "}
+            <b>improving</b>, and <b>aligning</b> their agentic behavior,
+            drawing on insights and approaches from game theory.
           </p>
           <div style={{ marginBottom: "1em", marginTop: "1em" }}></div>
           <h2 className="section-title">Recent Work</h2>
