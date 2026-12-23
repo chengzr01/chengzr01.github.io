@@ -61,7 +61,7 @@ function Page() {
                 <u>
                   <b>Zirui Cheng</b>
                 </u>
-                *, Zeyu Shen*, Thomas L. Griffiths, and Peter Henderson.
+                *, Zeyu Shen*, Thomas L. Griffiths, Peter Henderson.
                 <br />
                 <i>Preprint</i>.
                 <br />[<a href="https://arxiv.org/abs/2606.17657">arXiv</a>] [
@@ -98,6 +98,32 @@ function Page() {
                 <br /> [<a href="https://arxiv.org/abs/2509.22989">arXiv</a>] [
                 <a
                   href={require("../../assets/paper/cheng2026towards.pdf")}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  paper
+                </a>
+                ]
+              </div>
+            </li>
+            <li>
+              <div style={{ marginBottom: "0.5em", marginTop: "0.5em" }}>
+                <b>ResearchTown: Simulator of Human Research Community</b>
+                <br />
+                Haofei Yu*, Zhaochen Hong*,{" "}
+                <u>
+                  <b>Zirui Cheng</b>*
+                </u>
+                , Kunlun Zhu*, Keyang Xuan, Jinwei Yao, Tao Feng, Jiaxuan You.
+                <br />
+                <i>
+                  ICML 2025 – Forty-Second International Conference on Machine
+                  Learning
+                </i>
+                .
+                <br /> [<a href="https://arxiv.org/abs/2412.17767">arXiv</a>] [
+                <a
+                  href={require("../../assets/paper/yu2025research.pdf")}
                   target="_blank"
                   rel="noreferrer"
                 >
